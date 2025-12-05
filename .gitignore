@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Dataset and processed data
+processed_frames/
+FUKinect_Fall/
+*.rar
+*.zip
+*.mat
+dataset_splits/
+
+# Model checkpoints (too large for git)
+checkpoints/
+checkpoints_cnn_lstm/
+*.pth
+*.pkl
+*.h5
+*.ckpt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# Test videos
+test*.mp4
+test*.mov
+test*.avi
+
+# PDFs (keep only if needed, otherwise ignore)
+*.pdf
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
