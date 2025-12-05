@@ -273,7 +273,3 @@ Fall Detection System using Deep Learning
 Hari Narayana Rath
 https://github.com/Hari-Narayana-Rath/Fall-Detection
 ```
-
-## Contact
-
-For questions or issues, please open an issue on the GitHub repository.
