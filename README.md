@@ -263,13 +263,3 @@ See `requirements.txt` for complete list. Main dependencies:
 ## License
 
 This project is provided as-is for research and educational purposes.
-
-## Citation
-
-If you use this code in your research, please cite:
-
-```
-Fall Detection System using Deep Learning
-Hari Narayana Rath
-https://github.com/Hari-Narayana-Rath/Fall-Detection
-```
